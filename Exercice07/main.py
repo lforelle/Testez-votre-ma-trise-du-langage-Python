@@ -13,7 +13,7 @@ def square(number):
             print("Le paramètre doit être un nombre !")
             return None
 
-    if isinstance(number, (int, float)):    
+    if isinstance(number, (int, float)):
         return number**2
 
 
