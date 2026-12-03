@@ -7,7 +7,7 @@ class BankAccount:
     def deposit(self, amount):
         """pour déposer de l'argent sur le compte"""
         try:
-            self.amount = int(amount)
+            self.amount = float(amount)
             self.balance = self.balance + self.amount
         except ValueError:
             print("Le montant doit être numerique")

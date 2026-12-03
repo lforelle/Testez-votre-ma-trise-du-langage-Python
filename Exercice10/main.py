@@ -14,7 +14,8 @@ class Employee(Person):
 
     def display_details(self):
         """Affiche les détails de l'employé, y compris son salaire."""
-        print(f"Nom: {self.name} / Age: {self.age}ans / Salaire: {self.salary}€")
+        super().display_details()
+        print(f"Salaire: {self.salary}€")
 
 
 person1 = Person("Henry", 35)

@@ -27,7 +27,11 @@ class Library:
         """Supprime un livre de la bibliothèque en utilisant le titre du livre"""
 
         book_found = False
-        for book in self.books:
+        index = 0
+
+        while index < len(self.books):
+            book = self.books[index]
+
             if book.title == book_title:
                 book_found = True
                 num_index = self.books.index(book)
@@ -40,7 +44,8 @@ class Library:
                     print(f"==> Livre: '{book_title}' retiré de la bibliothèque\n")
                     return book
             else:
-                continue
+                index += 1
+
         if book_found is False:
             print("==> Le livre n'existe pas dans la bibliotheque !")
 
